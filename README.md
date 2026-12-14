@@ -15,23 +15,29 @@ A desktop-based personal finance management application developed using **C++ an
 
 ## Application Screenshots
 
-### Dashboard
-![Dashboard](Screen%20Shots/Dashboard.png)
+### 1. Welcome Screen
+![Welcome Screen](Screen%20Shots/Screenshot%202026-12-14%20212507.png)
 
-### Income Management
-![Income Management](Screen%20Shots/Income.png)
+### 2. Login Interface
+![Login Interface](Screen%20Shots/Screenshot%202026-12-14%20212526.png)
 
-### Expense Management
-![Expense Management](Screen%20Shots/Expenses.png)
+### 3. Main Dashboard
+![Main Dashboard](Screen%20Shots/Screenshot%202026-12-14%20212541.png)
 
-### Budget Management
-![Budget Management](Screen%20Shots/Budget.png)
+### 4. Income Management
+![Income Management](Screen%20Shots/Screenshot%202026-12-14%20212603.png)
 
-### Transaction History
-![Transaction History](Screen%20Shots/Transaction-History.png)
+### 5. Expense Management
+![Expense Management](Screen%20Shots/Screenshot%202026-12-14%20212624.png)
 
-### Financial Reports
-![Financial Reports](Screen%20Shots/Financial-Reports.png)
+### 6. Budget Management
+![Budget Management](Screen%20Shots/Screenshot%202026-12-14%20212652.png)
+
+### 7. Transaction History
+![Transaction History](Screen%20Shots/Screenshot%202026-12-14%20212710.png)
+
+### 8. Financial Reports & Charts
+![Financial Reports](Screen%20Shots/Screenshot%202026-12-14%20212733.png)
 
 ## Technologies Used
 
